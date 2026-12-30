@@ -18,6 +18,10 @@ It is important to note that the SCSVS only covers the security requirements spe
 
 Certification reports should clearly define the scope of the verification, specifying which smart contracts, components, or decentralized applications (dApps) were reviewed, and should list any excluded items from the review. The report should summarize the findings, detailing both passed and failed security controls, alongside guidance on how to remediate any failures.
 
+For each requirement, record its identifier and the evidence supporting the result. If a requirement does not apply to the reviewed design, mark it **Not applicable** and explain why. If it applies but verification is incomplete, mark it **Not assessed**, identify the missing evidence and state what would complete the review. List scope exclusions separately. An unassessed requirement cannot count as a pass or support a claim of full verification.
+
+For example, a requirement specific to upgrades could be inapplicable to a contract verified to be immutable. If the contract supports upgrades but the assessor lacks records of who controls them, the control remains unassessed. This distinction would make partial reviews easier to interpret without changing the requirements themselves.
+
 Industry-standard practices for security certification require thorough documentation of the verification process. This should include:
 
 - **Work papers**: Notes and records on each step of the verification process.
